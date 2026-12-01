@@ -144,3 +144,9 @@ form.search input:focus { outline: 3px solid var(--blue); outline-offset: 1px; b
 .search-results mark { background: #ffe9a8; color: inherit; border-radius: 3px; }
 .search-results p { margin: 0; padding: 14px 16px; color: #53607a; }
 @media (max-width: 520px) { form.search { width: 104px; } form.search input { font-size: 13px; line-height: 23px; height: 27px; } .search-results { right: auto; left: 50%; transform: translateX(-50%); } }
+
+/* Help page: a question that opens to show its answer (no script needed) */
+details { border-top: 1px solid rgba(20,33,61,.12); padding: 10px 0; }
+details:first-of-type { border-top: 0; }
+summary { cursor: pointer; font-weight: 800; font-size: 1.05rem; color: #14213d; }
+details p { margin: 8px 0 2px; }
